@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: theme('colors.cream');
+  color: theme('colors.ink');
+  font-family: theme('fontFamily.body');
+}
+
+h1, h2, h3, .font-display {
+  font-family: theme('fontFamily.display');
+}
+
+@layer components {
+  .site-header {
+    @apply sticky top-0 z-50 bg-cream/95 backdrop-blur border-b border-ink/10;
+  }
+
+  .site-header-inner {
+    @apply max-w-6xl mx-auto flex items-center justify-between px-6 py-4;
+  }
+
+  .site-brand {
+    @apply flex items-center gap-2 font-display text-lg sm:text-xl font-semibold text-ink;
+  }
+
+  .site-nav-links {
+    @apply hidden lg:flex items-center gap-8;
+  }
+
+  .site-nav-links a {
+    @apply text-xs font-semibold uppercase tracking-[0.14em] pb-1 border-b border-transparent text-ink/80 hover:text-crimson hover:border-crimson transition-colors;
+  }
+
+  .site-nav-links a.active {
+    @apply text-crimson border-crimson;
+  }
+
+  .site-nav-cta {
+    @apply hidden lg:inline-flex items-center gap-2 rounded-full border border-ink px-6 py-2.5 text-xs font-bold uppercase tracking-[0.1em] text-ink hover:bg-ink hover:text-cream transition-colors;
+  }
+
+  .nav-toggle {
+    @apply flex lg:hidden flex-col justify-center gap-[5px] w-8 h-8;
+  }
+
+  .nav-toggle span {
+    @apply block h-0.5 w-full bg-ink transition-transform duration-200;
+  }
+
+  .nav-toggle.open span:nth-child(1) {
+    @apply translate-y-[7px] rotate-45;
+  }
+
+  .nav-toggle.open span:nth-child(2) {
+    @apply opacity-0;
+  }
+
+  .nav-toggle.open span:nth-child(3) {
+    @apply -translate-y-[7px] -rotate-45;
+  }
+
+  .mobile-menu {
+    @apply lg:hidden hidden flex-col bg-cream border-b border-ink/10;
+  }
+
+  .mobile-menu.open {
+    @apply flex;
+  }
+
+  .mobile-menu a {
+    @apply px-6 py-4 text-sm font-semibold uppercase tracking-wide text-ink text-center border-b border-ink/10 last:border-0;
+  }
+
+  .eyebrow {
+    @apply text-gold text-xs sm:text-sm tracking-[0.25em] uppercase font-semibold;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gold px-6 py-3 text-sm sm:text-base font-semibold text-ink hover:bg-gold-light transition-colors;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-cream px-6 py-3 text-sm sm:text-base font-semibold text-cream hover:bg-cream hover:text-ink transition-colors;
+  }
+
+  .btn-outline-ink {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-ink px-6 py-3 text-sm sm:text-base font-semibold text-ink hover:bg-ink hover:text-cream transition-colors;
+  }
+
+  .hero-section {
+    @apply relative min-h-[80vh] sm:min-h-[88vh] overflow-hidden bg-ink flex items-end bg-cover bg-center;
+    background-image:
+      radial-gradient(ellipse at 20% 20%, rgba(201, 162, 75, 0.25), transparent 55%),
+      radial-gradient(ellipse at 80% 0%, rgba(122, 31, 43, 0.35), transparent 60%),
+      url('/photos/hero-beach.jpg');
+  }
+
+  .hero-overlay {
+    @apply absolute inset-0 bg-gradient-to-b from-black/20 via-black/10 to-black/70;
+  }
+
+  .hero-inner {
+    @apply relative z-10 max-w-6xl mx-auto w-full px-6 pb-14 sm:pb-20 pt-32;
+  }
+
+  .section {
+    @apply px-6 py-16 sm:py-24;
+  }
+
+  .section-inner {
+    @apply max-w-6xl mx-auto;
+  }
+
+  .card {
+    @apply rounded-3xl bg-white/60 border border-ink/5 p-6 sm:p-8 shadow-sm;
+  }
+
+  .card-dark {
+    @apply rounded-3xl bg-ink border border-white/10 p-6 sm:p-8;
+  }
+
+  .placeholder-tile {
+    @apply rounded-3xl bg-gradient-to-br from-crimson/20 via-gold/15 to-ink/10 border border-gold/20 flex items-center justify-center text-ink/40 aspect-[4/3];
+  }
+
+  .form-field {
+    @apply w-full rounded-2xl border border-ink/15 bg-white/70 px-4 py-3 text-ink placeholder:text-ink/40 focus:outline-none focus:ring-2 focus:ring-gold/60;
+  }
+
+  .form-label {
+    @apply block text-sm font-medium text-ink/70 mb-2;
+  }
+
+  .site-footer {
+    @apply bg-cream border-t border-ink/10 pt-12 pb-8 px-6;
+  }
+
+  .site-footer-inner {
+    @apply max-w-6xl mx-auto;
+  }
+
+  .site-footer-grid {
+    @apply flex flex-wrap justify-between gap-10;
+  }
+
+  .site-footer-nav {
+    @apply flex flex-col gap-2.5;
+  }
+
+  .site-footer-nav a {
+    @apply text-sm text-ink/70 hover:text-crimson transition-colors;
+  }
+
+  .site-footer-social {
+    @apply flex items-center justify-center w-10 h-10 rounded-full border border-ink/15 text-ink/60 hover:border-crimson hover:text-crimson transition-colors;
+  }
+
+  .site-footer-bottom {
+    @apply mt-10 pt-6 border-t border-ink/10 text-xs text-ink/50;
+  }
+
+  .booking-float {
+    @apply fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full bg-crimson px-5 py-3 text-sm font-semibold text-cream shadow-lg hover:bg-crimson/90 transition-colors;
+  }
+}

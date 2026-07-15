@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hình ảnh & Video - SunVibes Band</title>
+  <meta name="description" content="Thư viện ảnh thật từ các buổi diễn của SunVibes Band: tiệc cưới, sự kiện doanh nghiệp, resort, Tết và các thương hiệu tại Phan Thiết và khu vực lân cận." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body class="bg-cream text-ink">
+
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a href="index.html" class="site-brand">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" class="text-gold">
+          <circle cx="12" cy="12" r="4.2"/>
+          <path d="M12 2.5v3M12 18.5v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2.5 12h3M18.5 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/>
+        </svg>
+        SunVibes Band
+      </a>
+
+      <nav class="site-nav-links">
+        <a href="index.html" data-nav-link>Trang chủ</a>
+        <a href="gioi-thieu.html" data-nav-link>Giới thiệu</a>
+        <a href="dich-vu.html" data-nav-link>Dịch vụ</a>
+        <a href="gallery.html" data-nav-link>Hình ảnh</a>
+        <a href="repertoire.html" data-nav-link>Repertoire</a>
+        <a href="music-classes.html" data-nav-link>Đào tạo</a>
+      </nav>
+
+      <a href="lien-he.html" class="site-nav-cta">Đặt lịch</a>
+
+      <button class="nav-toggle" aria-label="Mở menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-menu">
+      <a href="index.html">Trang chủ</a>
+      <a href="gioi-thieu.html">Giới thiệu</a>
+      <a href="dich-vu.html">Dịch vụ</a>
+      <a href="gallery.html">Hình ảnh</a>
+      <a href="repertoire.html">Repertoire</a>
+      <a href="music-classes.html">Đào tạo</a>
+      <a href="lien-he.html">Đặt lịch</a>
+    </nav>
+  </header>
+
+  <section class="section pt-16 sm:pt-24 pb-8 sm:pb-10">
+    <div class="section-inner max-w-3xl">
+      <p class="eyebrow mb-3">Hình ảnh</p>
+      <h1 class="font-display text-3xl sm:text-4xl font-semibold mb-4">Khoảnh khắc từ những buổi diễn của SunVibes</h1>
+      <p class="text-ink/70 text-lg leading-relaxed">Ảnh thật từ các buổi tiệc cưới, sự kiện doanh nghiệp, resort và chương trình Tết mà SunVibes đã tham gia biểu diễn.</p>
+    </div>
+  </section>
+
+  <section class="section pt-0">
+    <div class="section-inner">
+      <div id="gallery-filters" class="flex flex-wrap gap-2 mb-8"></div>
+      <div id="gallery-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4"></div>
+    </div>
+  </section>
+
+  <div id="gallery-lightbox" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/90 p-4 sm:p-10">
+    <button id="gallery-lightbox-close" aria-label="Đóng" class="absolute top-4 right-4 sm:top-6 sm:right-6 text-cream/80 hover:text-cream">
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <img id="gallery-lightbox-img" src="" alt="" class="max-h-[88vh] max-w-full rounded-2xl object-contain" />
+  </div>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div class="site-footer-grid">
+        <div class="max-w-sm">
+          <div class="site-brand text-base">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" class="text-gold">
+              <circle cx="12" cy="12" r="4.2"/>
+              <path d="M12 2.5v3M12 18.5v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2.5 12h3M18.5 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/>
+            </svg>
+            SunVibes Band
+          </div>
+          <p class="mt-3 text-sm text-ink/60 leading-relaxed">Nhạc sống mộc mạc cho những buổi tối đáng nhớ.</p>
+        </div>
+
+        <nav class="site-footer-nav">
+          <a href="gioi-thieu.html">Giới thiệu</a>
+          <a href="dich-vu.html">Dịch vụ</a>
+          <a href="gallery.html">Hình ảnh</a>
+          <a href="repertoire.html">Repertoire</a>
+          <a href="music-classes.html">Đào tạo</a>
+          <a href="lien-he.html">Liên hệ</a>
+        </nav>
+
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wide text-ink/70 mb-3">Kết nối</div>
+          <a href="https://www.facebook.com/sunvibesBand.AcousticPT" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="site-footer-social">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+              <path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.51 1.49-3.9 3.77-3.9 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.44-4.92 8.44-9.94Z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="site-footer-bottom flex flex-wrap justify-between gap-2">
+        <span>© 2026 SunVibes Band. Bản demo, chưa phải website chính thức.</span>
+        <span>Phan Thiết, Bình Thuận</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="lien-he.html" class="booking-float">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>
+    Booking Now
+  </a>
+
+  <script type="module" src="/src/main.js"></script>
+  <script type="module" src="/src/gallery.js"></script>
+</body>
+</html>
