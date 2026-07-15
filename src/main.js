@@ -1,5 +1,6 @@
 import 'lucide'
 import { createIcons, icons } from 'lucide'
+import './i18n.js'
 
 createIcons({ icons })
 

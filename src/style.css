@@ -199,4 +199,8 @@ h1, h2, h3, .font-display {
   .icon-hover:hover {
     @apply scale-125;
   }
+
+  .lang-switcher {
+    @apply text-xs font-semibold uppercase tracking-wide border border-ink/15 rounded-full pl-3 pr-7 py-1.5 bg-cream text-ink/70 hover:border-gold focus:outline-none focus:ring-2 focus:ring-gold/50 transition-all duration-300 cursor-pointer;
+  }
 }
