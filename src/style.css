@@ -31,6 +31,14 @@ h1, h2, h3, .font-display {
     @apply flex items-center gap-2 font-display text-lg sm:text-xl font-semibold text-ink;
   }
 
+  .site-brand svg {
+    @apply transition-transform duration-300;
+  }
+
+  .site-brand:hover svg {
+    @apply rotate-45 scale-110;
+  }
+
   .site-nav-links {
     @apply hidden lg:flex items-center gap-8;
   }
@@ -44,7 +52,7 @@ h1, h2, h3, .font-display {
   }
 
   .site-nav-cta {
-    @apply hidden lg:inline-flex items-center gap-2 rounded-full border border-ink px-6 py-2.5 text-xs font-bold uppercase tracking-[0.1em] text-ink hover:bg-ink hover:text-cream transition-colors;
+    @apply hidden lg:inline-flex items-center gap-2 rounded-full border border-ink px-6 py-2.5 text-xs font-bold uppercase tracking-[0.1em] text-ink hover:bg-ink hover:text-cream transition-all duration-300 hover:scale-105 active:scale-95;
   }
 
   .nav-toggle {
@@ -84,15 +92,15 @@ h1, h2, h3, .font-display {
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gold px-6 py-3 text-sm sm:text-base font-semibold text-ink hover:bg-gold-light transition-colors;
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gold px-6 py-3 text-sm sm:text-base font-semibold text-ink hover:bg-gold-light transition-all duration-300 hover:scale-105 hover:shadow-lg active:scale-95;
   }
 
   .btn-outline {
-    @apply inline-flex items-center justify-center gap-2 rounded-full border border-cream px-6 py-3 text-sm sm:text-base font-semibold text-cream hover:bg-cream hover:text-ink transition-colors;
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-cream px-6 py-3 text-sm sm:text-base font-semibold text-cream hover:bg-cream hover:text-ink transition-all duration-300 hover:scale-105 active:scale-95;
   }
 
   .btn-outline-ink {
-    @apply inline-flex items-center justify-center gap-2 rounded-full border border-ink px-6 py-3 text-sm sm:text-base font-semibold text-ink hover:bg-ink hover:text-cream transition-colors;
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-ink px-6 py-3 text-sm sm:text-base font-semibold text-ink hover:bg-ink hover:text-cream transition-all duration-300 hover:scale-105 active:scale-95;
   }
 
   .hero-section {
@@ -120,15 +128,27 @@ h1, h2, h3, .font-display {
   }
 
   .card {
-    @apply rounded-3xl bg-white/60 border border-ink/5 p-6 sm:p-8 shadow-sm;
+    @apply rounded-3xl bg-white/60 border border-ink/5 p-6 sm:p-8 shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-gold/30;
   }
 
   .card-dark {
-    @apply rounded-3xl bg-ink border border-white/10 p-6 sm:p-8;
+    @apply rounded-3xl bg-ink border border-white/10 p-6 sm:p-8 transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
   }
 
   .placeholder-tile {
-    @apply rounded-3xl bg-gradient-to-br from-crimson/20 via-gold/15 to-ink/10 border border-gold/20 flex items-center justify-center text-ink/40 aspect-[4/3];
+    @apply rounded-3xl bg-gradient-to-br from-crimson/20 via-gold/15 to-ink/10 border border-gold/20 flex items-center justify-center text-ink/40 aspect-[4/3] transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
+  }
+
+  .media-frame {
+    @apply overflow-hidden;
+  }
+
+  .media-frame img {
+    @apply transition-transform duration-500 ease-out;
+  }
+
+  .media-frame:hover img {
+    @apply scale-110;
   }
 
   .form-field {
@@ -160,7 +180,7 @@ h1, h2, h3, .font-display {
   }
 
   .site-footer-social {
-    @apply flex items-center justify-center w-10 h-10 rounded-full border border-ink/15 text-ink/60 hover:border-crimson hover:text-crimson transition-colors;
+    @apply flex items-center justify-center w-10 h-10 rounded-full border border-ink/15 text-ink/60 hover:border-crimson hover:text-crimson transition-all duration-300 hover:scale-110;
   }
 
   .site-footer-bottom {
@@ -168,6 +188,15 @@ h1, h2, h3, .font-display {
   }
 
   .booking-float {
-    @apply fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full bg-crimson px-5 py-3 text-sm font-semibold text-cream shadow-lg hover:bg-crimson/90 transition-colors;
+    @apply fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full bg-crimson px-5 py-3 text-sm font-semibold text-cream shadow-lg hover:bg-crimson/90 transition-all duration-300 hover:scale-105 active:scale-95;
+  }
+
+  .icon-hover {
+    @apply transition-transform duration-300 inline-flex;
+  }
+
+  a:hover .icon-hover,
+  .icon-hover:hover {
+    @apply scale-125;
   }
 }
